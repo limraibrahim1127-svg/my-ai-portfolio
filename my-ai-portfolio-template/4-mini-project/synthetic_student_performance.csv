@@ -1,0 +1,101 @@
+student_id,name,subject,internal_marks,external_marks,attendance_pct
+S001,Nithin Raj,Physics,10,32,62.2
+S002,Ishaan Gupta,Physics,31,49,54.3
+S003,Neha Joshi,Mathematics,10,20,60.9
+S004,Farhan Ali,Mathematics,27,27,85.8
+S005,Siddharth Jain,Data Structures,17,43,79.5
+S006,Aarav Sharma,Chemistry,32,42,67.0
+S007,Ishaan Gupta,Computer Science,40,36,55.1
+S008,Rahul Verma,Physics,21,37,80.2
+S009,Ananya Patel,Database Management,27,22,98.7
+S010,Rahul Verma,Physics,27,33,91.5
+S011,Zoya Ahmed,Biology,28,27,85.2
+S012,Ananya Patel,Computer Science,34,33,99.3
+S013,Sana Khan,Physics,22,32,72.7
+S014,Aisha Thomas,Chemistry,21,37,60.5
+S015,Vikram Reddy,Physics,29,55,58.6
+S016,Divya Krishnan,Computer Science,15,44,69.0
+S017,Nithin Raj,Computer Science,31,35,92.1
+S018,Yusuf Khan,Mathematics,17,17,90.3
+S019,Rahul Verma,English,12,28,95.7
+S020,Manoj Pillai,Biology,16,56,75.0
+S021,Nithin Raj,Database Management,14,31,57.0
+S022,Divya Krishnan,English,33,52,71.4
+S023,Manoj Pillai,Data Structures,21,29,99.9
+S024,Ishaan Gupta,Database Management,12,18,93.1
+S025,Ishaan Gupta,Chemistry,35,58,71.1
+S026,Arjun Kumar,Data Structures,22,53,99.8
+S027,Farhan Ali,English,27,15,84.0
+S028,Diya Singh,English,34,56,67.0
+S029,Priya Iyer,Data Structures,15,44,50.2
+S030,Divya Krishnan,English,26,26,75.4
+S031,Diya Singh,English,36,55,75.4
+S032,Rohan Das,Chemistry,21,25,77.0
+S033,Yusuf Khan,Mathematics,29,35,74.4
+S034,Diya Singh,Biology,38,34,62.0
+S035,Sana Khan,Physics,12,46,90.8
+S036,Yusuf Khan,Chemistry,14,57,73.8
+S037,Sneha Kapoor,Chemistry,18,48,93.6
+S038,Neha Joshi,Computer Science,39,49,87.8
+S039,Siddharth Jain,Computer Science,32,34,69.9
+S040,Pooja Mishra,Biology,24,48,72.6
+S041,Sana Khan,Computer Science,12,36,51.1
+S042,Sneha Kapoor,Computer Science,28,29,50.4
+S043,Siddharth Jain,Mathematics,17,19,95.3
+S044,Karan Mehta,Physics,26,30,63.9
+S045,Kavya Menon,Computer Science,27,23,86.2
+S046,Manoj Pillai,Database Management,17,45,90.4
+S047,Rohan Das,Physics,13,57,71.6
+S048,Neha Joshi,Data Structures,24,18,83.7
+S049,Nithin Raj,Physics,11,40,86.4
+S050,Diya Singh,Computer Science,16,27,76.8
+S051,Ishaan Gupta,Data Structures,15,32,73.1
+S052,Arjun Kumar,Database Management,35,50,54.9
+S053,Nithin Raj,Mathematics,12,30,58.3
+S054,Kavya Menon,Database Management,16,40,95.1
+S055,Meera Nair,Data Structures,10,39,63.3
+S056,Aditya Rao,English,23,59,97.9
+S057,Sneha Kapoor,Database Management,14,27,64.8
+S058,Ananya Patel,Mathematics,33,35,52.9
+S059,Manoj Pillai,Database Management,26,48,57.9
+S060,Farhan Ali,Physics,37,26,53.4
+S061,Arjun Kumar,Computer Science,22,22,97.1
+S062,Manoj Pillai,Computer Science,28,53,52.0
+S063,Arjun Kumar,Data Structures,31,52,78.3
+S064,Karan Mehta,English,16,57,85.8
+S065,Sana Khan,English,22,23,83.6
+S066,Priya Iyer,Database Management,20,19,50.5
+S067,Zoya Ahmed,Physics,12,49,60.7
+S068,Vikram Reddy,Chemistry,39,37,94.0
+S069,Sana Khan,Biology,19,25,71.9
+S070,Sneha Kapoor,English,29,56,76.4
+S071,Pooja Mishra,English,39,57,55.2
+S072,Ishaan Gupta,English,13,21,87.1
+S073,Ishaan Gupta,English,19,53,60.5
+S074,Karan Mehta,Computer Science,31,55,92.6
+S075,Farhan Ali,Database Management,18,18,54.6
+S076,Neha Joshi,English,11,15,66.7
+S077,Ishaan Gupta,English,15,43,77.6
+S078,Neha Joshi,Mathematics,13,19,97.3
+S079,Siddharth Jain,Chemistry,27,17,91.7
+S080,Manoj Pillai,Chemistry,23,23,52.1
+S081,Aisha Thomas,Mathematics,38,37,60.5
+S082,Sana Khan,Physics,21,50,94.2
+S083,Neha Joshi,Chemistry,39,30,93.2
+S084,Meera Nair,Data Structures,10,26,86.8
+S085,Karan Mehta,Data Structures,35,57,93.2
+S086,Sana Khan,English,15,59,55.4
+S087,Ananya Patel,Database Management,17,27,90.8
+S088,Aditya Rao,Biology,19,29,61.1
+S089,Pooja Mishra,Computer Science,22,36,63.9
+S090,Arjun Kumar,English,21,56,75.5
+S091,Pooja Mishra,Biology,40,16,55.8
+S092,Vikram Reddy,Chemistry,28,31,51.9
+S093,Zoya Ahmed,Data Structures,21,35,71.8
+S094,Farhan Ali,Physics,22,51,59.5
+S095,Ananya Patel,Data Structures,10,48,96.3
+S096,Sneha Kapoor,Computer Science,21,42,53.5
+S097,Pooja Mishra,Biology,29,35,83.2
+S098,Diya Singh,English,26,34,83.3
+S099,Karan Mehta,Data Structures,32,33,77.7
+S100,Rohan Das,Data Structures,31,39,83.9
