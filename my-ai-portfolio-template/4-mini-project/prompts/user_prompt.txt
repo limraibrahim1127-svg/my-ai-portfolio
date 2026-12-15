@@ -1,0 +1,11 @@
+Create a four-week study plan and a short explanation for the selected student.
+
+Use only this selected-student context, which was computed from the uploaded CSV using
+pandas. Do not ask for or reproduce other students' rows.
+
+Computed facts:
+{computed_facts}
+
+Explain the subject-level comparison in plain language using only the facts above. Focus
+on the supplied plan_focus_subjects. Keep every task constructive, specific, and free of
+unsupported numeric claims. Return only the required JSON object.

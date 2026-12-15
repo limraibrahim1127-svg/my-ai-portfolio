@@ -1,0 +1,6 @@
+The previous response failed application validation:
+{validation_error}
+
+Regenerate the entire response as valid JSON using only the same computed facts already
+provided. Do not repeat unsupported numeric claims or negative labels. Preserve the exact
+four-week schema and use only supplied plan_focus_subjects. Return JSON only.
